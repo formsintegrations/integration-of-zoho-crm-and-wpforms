@@ -46,7 +46,8 @@
     "gettext-parser": "npx react-gettext-parser --output ./locale.pot --config ./gettext-parser.config.js  './frontend/src/**/{*.js,*.jsx}'",
     "i18n:json": "npx po2json locale.pot languages/bitwpfzc-admin-script.json -f jed1.x",
     "i18n:php": "[ ! -d \"languages/\" ] && mkdir languages/;node ./pot-to-php.js locale.pot languages/generatedString.php bitwpfzc;wp i18n make-pot ./ --include=*.php --skip-js --slug=bitwpfzc --headers='{\"Last-Translator\":\"support@formsintegrations.com\",\"Language-Team\":\"support@formsintegrations.com\",\"PO-Revision-Date\":\"\",\"Report-Msgid-Bugs-To\":\"\"}'",
-    "production": "composer i --no-dev && pnpm install && pnpm build && pnpm gettext-parser && pnpm i18n:php"
+    "production": "composer i --no-dev && pnpm install && pnpm build && pnpm gettext-parser && pnpm i18n:php",
+    "zip": "bin/build-zip.sh"
   },
   "husky": {
     "hooks": {
