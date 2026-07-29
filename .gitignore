@@ -2,6 +2,8 @@ composer.lock
 locale.pot
 node_modules/
 yarn.lock
+pnpm-lock.yaml
+locale.pot
 vendor/
 assets
 languages/
@@ -9,5 +11,4 @@ languages/
 .vscode/settings.json
 .idea
 port
-.vite
-.vscode
+/build
